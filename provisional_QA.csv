@@ -1,0 +1,17 @@
+set,criterion,Y,P,N,NA,U,total
+historical_89,QA1,89,0,0,0,0,89
+historical_89,QA2,86,3,0,0,0,89
+historical_89,QA3,62,27,0,0,0,89
+historical_89,QA4,7,81,0,0,1,89
+historical_89,QA5,3,48,0,38,0,89
+historical_89,QA6,22,61,5,0,1,89
+historical_89,QA7,0,88,0,0,1,89
+historical_89,QA8,5,83,0,0,1,89
+separate_11,QA1,11,0,0,0,0,11
+separate_11,QA2,11,0,0,0,0,11
+separate_11,QA3,6,4,0,0,1,11
+separate_11,QA4,1,8,0,0,2,11
+separate_11,QA5,1,3,0,5,2,11
+separate_11,QA6,0,9,0,0,2,11
+separate_11,QA7,0,9,0,0,2,11
+separate_11,QA8,1,7,1,0,2,11

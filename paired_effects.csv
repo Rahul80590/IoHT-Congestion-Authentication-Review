@@ -1,0 +1,17 @@
+load,auth_demand,outcome,n,gain_pp,boot_CI_low,boot_CI_high
+low,low,emergency_DDR,30,0.0,0.0,0.0
+low,low,emergency_TADR,30,0.0,0.0,0.0
+low,low,routine_TADR,30,0.0,0.0,0.0
+low,low,emergency_L,30,0.0,0.0,0.0
+low,high,emergency_DDR,30,0.0,0.0,0.0
+low,high,emergency_TADR,30,0.0196,0.0,0.049
+low,high,routine_TADR,30,-0.0015,-0.0045,0.0
+low,high,emergency_L,30,-0.0196,-0.049,0.0
+high,low,emergency_DDR,30,0.0,0.0,0.0
+high,low,emergency_TADR,30,4.6712,4.1825,5.1803
+high,low,routine_TADR,30,0.0,0.0,0.0
+high,low,emergency_L,30,-4.6712,-5.1809,-4.1827
+high,high,emergency_DDR,30,0.0,0.0,0.0
+high,high,emergency_TADR,30,0.3716,0.2573,0.4938
+high,high,routine_TADR,30,-0.0374,-0.0501,-0.0258
+high,high,emergency_L,30,-0.3716,-0.4939,-0.2573

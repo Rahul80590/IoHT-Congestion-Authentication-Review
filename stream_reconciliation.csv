@@ -1,0 +1,11 @@
+database,stream,raw,removed,retained,execution,query_status,source
+PubMed,S1,13,0,13,2026-12-07T06:16:43.969121+00:00,Exact archived submitted query and raw ESearch,S1_query.txt; search_log.csv; S1_esearch.json
+PubMed,S2,57,0,57,2026-12-07T06:16:46.031082+00:00,Exact archived submitted query and raw ESearch,S2_query.txt; search_log.csv; S2_esearch.json
+PubMed,S3,162,0,162,2026-12-07T06:16:47.501137+00:00,Exact archived submitted query and raw ESearch,S3_query.txt; search_log.csv; S3_esearch.json
+PubMed,S4,11,0,11,2026-12-07T06:16:48.903402+00:00,Exact archived submitted query and raw ESearch,S4_query.txt; search_log.csv; S4_esearch.json
+IEEE Xplore,S1,147,0,147,Filename label 2026-12-07; exact UI execution timestamp unverified,Stream mapping reconciled to reported counts; exact executed expression unverified,export2026.12.07-04.16.49.csv
+IEEE Xplore,S2,604,0,604,Filename label 2026-12-07; exact UI execution timestamp unverified,Stream mapping reconciled to reported counts; exact executed expression unverified,export2026.12.07-04.03.40.csv
+IEEE Xplore,S3-A1,1093,13,1080,Filename label 2026-12-07; exact UI execution timestamp unverified,Stream mapping reconciled to reported counts; exact executed expression unverified,export2026.12.07-04.45.39.csv; export2026.12.07-04.47.40.csv
+IEEE Xplore,S3-A2,873,0,873,Filename label 2026-12-07; exact UI execution timestamp unverified,Stream mapping reconciled to reported counts; exact executed expression unverified,export2026.12.07-04.21.59.csv
+IEEE Xplore,S3-B,699,0,699,Filename label 2026-12-07; exact UI execution timestamp unverified,Stream mapping reconciled to reported counts; exact executed expression unverified,export2026.12.07-03.59.01.csv
+IEEE Xplore,S4,217,0,217,Filename label 2026-12-07; exact UI execution timestamp unverified,Stream mapping reconciled to reported counts; exact executed expression unverified,export2026.12.07-04.02.33.csv

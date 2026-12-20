@@ -1,0 +1,90 @@
+id,register_id,doi,proposed_use,review5_ref,normalized_match,archive_basis,date,date_basis,language_metadata,author_decision
+PS-001,IEEE-10400449,10.1109/access.2024.3354722,Qualitative,,No direct match,Record or text + archive,2024-01-15,Online / electronic,Language unverified,Pending
+PS-002,IEEE-7779130,10.1109/access.2016.2637887,Qualitative,,No direct match,Record or text + archive,2016-12-09,Online / electronic,Language unverified,Pending
+PS-003,IEEE-9514902,10.1109/access.2021.3105600,Qualitative,,No direct match,Record or text + archive,2021-08-17,Online / electronic,Language unverified,Pending
+PS-004,PMID-32682657,10.1016/j.jiph.2020.06.027,Qualitative,,No direct match,Archive only,2020-07-15,Online / electronic,eng,Pending
+PS-005,PMID-40665167,10.1038/s41598-025-09696-3,Qualitative,,No direct match,Record or text + archive,2025-07-15,Online / electronic,eng,Pending
+PS-006,PMID-36679719,10.3390/s23020923,Qualitative,36,DOI,Passage checked,2023-01-13,Online / electronic,eng,Pending
+PS-007,PMID-42399281,10.1038/s41598-026-53641-x,Qualitative,59,DOI,Passage checked,2026-07-03,Online / electronic,eng,Pending
+PS-008,IEEE-10063555,10.1109/tps-isa56441.2022.00034,Qualitative,,No direct match,Proceedings abstract + preprint,2023-03-15,Online / electronic,Language unverified,Pending
+PS-009,IEEE-10098566,10.1109/access.2023.3266067,Qualitative,,No direct match,Record or text + archive,2023-04-10,Online / electronic,Language unverified,Pending
+PS-010,IEEE-10234417,10.1109/access.2023.3310264,Selected claim,,No direct match,Copy,2023-08-30,Online / electronic,Language unverified,Pending
+PS-011,IEEE-10238713,10.1109/access.2023.3311756,Selected claim,,No direct match,Copy,2023-09-04,Online / electronic,Language unverified,Pending
+PS-012,IEEE-10460552,10.1109/access.2024.3373879,Selected claim,,No direct match,Copy,2024-03-05,Online / electronic,Language unverified,Pending
+PS-013,IEEE-11177546,10.1109/ojcoms.2025.3612475,Selected claim,,No direct match,Copy,2025-09-24,Online / electronic,Language unverified,Pending
+PS-015,PMID-27023540,10.3390/s16040424,Qualitative,,No direct match,Record or text + archive,2016-03-24,Online / electronic,eng,Pending
+PS-016,PMID-39800740,10.1038/s41598-024-84713-5,Qualitative,,No direct match,Passage checked,2025-01-12,Online / electronic,eng,Pending
+PS-017,PMID-41272028,10.1038/s41598-025-28703-1,Selected claim,48,DOI,Passage checked,2025-11-21,Online / electronic,eng,Pending
+PS-018,PMID-41453971,10.1038/s41598-025-33235-9,Selected claim,49,DOI,Passage checked,2025-12-26,Online / electronic,eng,Pending
+PS-019,PMID-43134571,10.3389/fdgth.2026.1963337,Selected claim,,No direct match,Passage checked,2026-11-19,Online / electronic,eng,Pending
+PS-021,WOS:000901291400001,10.3390/electronics11244155,Selected claim,,No direct match,Record or text + archive,2022,Year only,English,Pending
+PS-022,IEEE-10071527,10.1109/jiot.2023.3257543,Selected claim,15,DOI,Archive only,2023-03-15,Online / electronic,Language unverified,Pending
+PS-023,IEEE-9456085,10.1109/tii.2021.3089462,Selected claim,32,DOI,Passage checked,2021-06-15,Online / electronic,Language unverified,Pending
+PS-026,WOS:001578564100001,10.1002/itl2.70136,Selected claim,40,DOI,Publisher text,2025,Year only,English,Pending
+PS-027,PMID-42447080,10.1371/journal.pone.0352502,Selected claim,41,DOI,Publisher text,2026-07-14,Online / electronic,eng,Pending
+PS-029,IEEE-9016004,10.1109/access.2020.2976819,Selected claim,39,DOI,Passage checked,2020-02-27,Online / electronic,Language unverified,Pending
+PS-030,IEEE-9398691,10.1109/access.2021.3071508,Selected claim,5,DOI,Copy,2021-04-07,Online / electronic,Language unverified,Pending
+PS-031,IEEE-9422800,10.1109/access.2021.3077472,Selected claim,8,DOI,Copy,2021-05-04,Online / electronic,Language unverified,Pending
+PS-032,IEEE-10419338,10.1109/access.2024.3361921,Selected claim,14,DOI,Record or text + archive,2024-02-05,Online / electronic,Language unverified,Pending
+PS-033,IEEE-10675052,10.1109/icspcre62303.2024.10675052,Qualitative,53,DOI,Record or text + archive,2024-11-25,Online / electronic,Language unverified,Pending
+PS-034,IEEE-9309371,10.1109/jiot.2020.3047662,Selected claim,13,DOI,Passage checked,2020-12-28,Online / electronic,eng,Pending
+PS-038,IEEE-10309945,10.1109/tifs.2023.3330577,Qualitative,,No direct match,Abstract,2023-11-06,Online / electronic,Language unverified,Pending
+PS-039,IEEE-10747258,10.1109/jiot.2024.3493419,Qualitative,,No direct match,Abstract,2024-11-07,Online / electronic,Language unverified,Pending
+PS-040,IEEE-10818977,10.1109/jsyst.2024.3519516,Qualitative,,No direct match,Archive only,2024-12-31,Online / electronic,Language unverified,Pending
+PS-042,IEEE-11438760,10.1109/iccist67338.2025.11438760,Qualitative,,No direct match,Archive only,2026-03-24,Online / electronic,Language unverified,Pending
+PS-043,IEEE-11621197,10.1109/ais69919.2026.11621197,Qualitative,,No direct match,Archive only,2026-07-28,Online / electronic,Language unverified,Pending
+PS-044,IEEE-11658669,10.1109/jiot.2026.3724787,Qualitative,74,DOI,Abstract,2026-08-18,Online / electronic,Language unverified,Pending
+PS-045,IEEE-11658677,10.1109/jiot.2026.3724825,Qualitative,,No direct match,Abstract,2026-08-18,Online / electronic,Language unverified,Pending
+PS-046,IEEE-11690588,10.1109/jiot.2026.3733478,Qualitative,,No direct match,Abstract,2026-09-15,Online / electronic,Language unverified,Pending
+PS-048,IEEE-7363124,10.1109/cit/iucc/dasc/picom.2015.83,Qualitative,,No direct match,Index + archive,2015-12-28,Online / electronic,Language unverified,Pending
+PS-049,IEEE-7519423,10.1109/tenconspring.2016.7519423,Qualitative,75,DOI,Record or text + archive,2016-07-25,Online / electronic,Language unverified,Pending
+PS-052,IEEE-8319222,10.1109/ccnc.2018.8319222,Qualitative,,No direct match,Archive only,2018-03-19,Online / electronic,Language unverified,Pending
+PS-053,IEEE-8580600,10.1109/twc.2018.2886255,Qualitative,,No direct match,Index + archive,2018-12-18,Online / electronic,Language unverified,Pending
+PS-054,IEEE-8648064,10.1109/glocom.2018.8648064,Qualitative,,No direct match,Archive only,2019-02-21,Online / electronic,Language unverified,Pending
+PS-056,IEEE-9127942,10.1109/access.2020.3005592,Selected claim,54,DOI,Passage checked,2020-06-29,Online / electronic,Language unverified,Pending
+PS-057,IEEE-9219586,10.1109/iscc50000.2020.9219586,Qualitative,,No direct match,Record or text + archive,2020-10-12,Online / electronic,Language unverified,Pending
+PS-058,IEEE-9440455,10.1109/access.2021.3083576,Selected claim,60,DOI,Passage checked,2021-05-25,Online / electronic,Language unverified,Pending
+PS-059,IEEE-9785811,10.1109/access.2022.3179418,Selected claim,,No direct match,Copy,2022-05-30,Online / electronic,Language unverified,Pending
+PS-062,IEEE-11324858,10.1109/comnetsat68601.2025.11324858,Qualitative,,No direct match,Record or text + archive,2026-01-13,Online / electronic,Language unverified,Pending
+PS-066,PMID-26999162,10.3390/s16030401,Selected claim,25,DOI,Passage checked,2016-03-18,Online / electronic,eng,Pending
+PS-068,WOS:000718942600007,10.1016/j.comcom.2021.10.016,Qualitative,33,DOI,Publisher preview,2022,Year only,English,Pending
+PS-070,WOS:001348375400001,10.1016/j.comnet.2024.110862,Qualitative,43,DOI,Publisher preview,2024,Year only,English,Pending
+PS-073,PMID-42198031,10.3390/s26103223,Selected claim,56,DOI,Passage checked,2026-05-19,Online / electronic,eng,Pending
+PS-074,IEEE-10906502,10.1109/jiot.2025.3543488,Selected claim,57,DOI,Record or text + archive,2025-02-27,Online / electronic,Language unverified,Pending
+PS-077,PMID-40363332,10.3390/s25092894,Selected claim,63,DOI,Passage checked,2025-05-03,Online / electronic,eng,Pending
+PS-078,PMID-41872921,10.1186/s12962-026-00737-w,Selected claim,42,DOI,Publisher text,2026-03-23,Online / electronic,eng,Pending
+PS-080,IEEE-7346719,10.1109/ic3.2015.7346719,Qualitative,35,DOI,Archive only,2015-12-07,Online / electronic,Language unverified,Pending
+PS-081,IEEE-9411816,10.1109/jsen.2021.3075241,Selected claim,29,DOI,Record or text + archive,2021-04-23,Online / electronic,Language unverified,Pending
+PS-082,IEEE-9343268,10.1109/jiot.2021.3055827,Selected claim,12,DOI,Record or text + archive,2021-02-01,Online / electronic,Language unverified,Pending
+PS-084,IEEE-10182952,10.1109/iwcmc58020.2023.10182952,Selected claim,65,DOI,Record or text + archive,2023-07-21,Online / electronic,Language unverified,Pending
+PS-085,IEEE-7763246,10.1109/wimob.2016.7763246,Selected claim,28,DOI,Archive only,2016-12-05,Online / electronic,Language unverified,Pending
+PS-086,IEEE-10005380,10.1109/icm56065.2022.10005380,Qualitative,,No direct match,Index + archive,2023-01-09,Online / electronic,Language unverified,Pending
+PS-087,IEEE-10175066,10.1109/jsen.2023.3290612,Qualitative,,No direct match,Record or text + archive,2023-07-06,Online / electronic,Language unverified,Pending
+PS-090,IEEE-10437806,10.1109/globecom54140.2023.10437806,Qualitative,,No direct match,Record or text + archive,2024-02-26,Online / electronic,Language unverified,Pending
+PS-091,IEEE-10558672,10.1109/iscas58744.2024.10558672,Selected claim,,No direct match,Archive only,2024-07-02,Online / electronic,Language unverified,Pending
+PS-092,IEEE-10607876,10.1109/lsens.2024.3432161,Qualitative,,No direct match,Record or text + archive,2024-07-23,Online / electronic,Language unverified,Pending
+PS-093,IEEE-10677383,10.1109/access.2024.3458424,Qualitative,55,DOI,Archive only,2024-09-11,Online / electronic,Language unverified,Pending
+PS-094,IEEE-10792881,10.1109/access.2024.3515197,Selected claim,,No direct match,Passage checked,2024-12-11,Online / electronic,Language unverified,Pending
+PS-095,IEEE-10843405,10.1109/jiot.2025.3529952,Selected claim,,No direct match,Archive only,2025-01-16,Online / electronic,Language unverified,Pending
+PS-096,IEEE-11208548,10.1109/twc.2025.3620434,Qualitative,47,DOI,Index + archive,2025-10-20,Online / electronic,Language unverified,Pending
+PS-097,IEEE-11224910,10.1109/jiot.2025.3628870,Qualitative,45,DOI,Abstract,2025-11-04,Online / electronic,Language unverified,Pending
+PS-098,IEEE-11303172,10.1109/jiot.2025.3645366,Selected claim,,No direct match,Index + archive,2025-12-17,Online / electronic,Language unverified,Pending
+PS-099,IEEE-11395544,10.1109/tnse.2026.3664406,Qualitative,46,DOI,Record or text + archive,2026-02-13,Online / electronic,Language unverified,Pending
+PS-100,IEEE-11542117,10.1109/icoei68323.2026.11542117,Qualitative,,No direct match,Record or text + archive,2026-06-03,Online / electronic,Language unverified,Pending
+PS-101,IEEE-11641617,10.1109/jiot.2026.3719938,Qualitative,,No direct match,Abstract,2026-08-04,Online / electronic,Language unverified,Pending
+PS-102,IEEE-11650623,10.1109/idsac70973.2026.11650623,Qualitative,58,DOI,Record or text + archive,2026-08-21,Online / electronic,Language unverified,Pending
+PS-103,IEEE-7371730,10.1109/nca.2015.38,Qualitative,,No direct match,Record or text + archive,2016-01-07,Online / electronic,Language unverified,Pending
+PS-104,IEEE-7530829,10.1109/tmc.2016.2598166,Qualitative,,No direct match,Copy,2016-08-03,Online / electronic,Language unverified,Pending
+PS-105,IEEE-7737975,10.1109/fuzz-ieee.2016.7737975,Qualitative,,No direct match,Record or text + archive,2016-11-10,Online / electronic,Language unverified,Pending
+PS-106,IEEE-7925818,10.1109/wcnc.2017.7925818,Qualitative,,No direct match,Record or text + archive,2017-05-11,Online / electronic,Language unverified,Pending
+PS-107,IEEE-7934300,10.1109/access.2017.2708760,Selected claim,,No direct match,Passage checked,2017-05-26,Online / electronic,Language unverified,Pending
+PS-108,IEEE-8055547,10.1109/access.2017.2758348,Selected claim,,No direct match,Copy,2017-10-02,Online / electronic,Language unverified,Pending
+PS-109,IEEE-8069990,10.1109/tenconspring.2017.8069990,Qualitative,,No direct match,Archive only,2017-10-19,Online / electronic,Language unverified,Pending
+PS-111,IEEE-9737567,10.1109/jiot.2022.3160633,Qualitative,50,DOI,Passage checked,2022-03-18,Online / electronic,Language unverified,Pending
+PS-112,PMID-35755326,10.1007/s42979-022-01238-2,Selected claim,,No direct match,Passage checked,2022-06-20,Online / electronic,eng,Pending
+PS-113,IEEE-9477028,10.1109/ojcs.2021.3095341,Selected claim,,No direct match,Passage checked,2021-07-07,Online / electronic,Language unverified,Pending
+PS-114,IEEE-9950052,10.1109/access.2022.3217230,Selected claim,,No direct match,Copy,2022-11-14,Online / electronic,Language unverified,Pending
+PS-115,IEEE-9490200,10.1109/access.2021.3097403,Selected claim,,No direct match,Copy,2021-07-19,Online / electronic,Language unverified,Pending
+PS-116,IEEE-9112157,10.1109/access.2020.3001152,Selected claim,,No direct match,Copy,2020-06-09,Online / electronic,Language unverified,Pending
+PS-117,IEEE-9502075,10.1109/access.2021.3101308,Selected claim,,No direct match,Copy,2021-07-30,Online / electronic,Language unverified,Pending
+PS-118,IEEE-9422780,10.1109/tgcn.2021.3077318,Qualitative,,No direct match,Record or text + archive,2021-05-04,Online / electronic,Language unverified,Pending

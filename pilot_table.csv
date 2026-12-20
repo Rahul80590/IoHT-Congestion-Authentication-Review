@@ -1,0 +1,9 @@
+load,auth_demand,policy,emergency_DDR,emergency_TADR,routine_TADR,UMAR,UMAR_upper,VFAR,IFRR
+low,low,fifo,100.00,100.00,100.00,0.00,0.00,100.00,100.00
+low,low,priority,100.00,100.00,100.00,0.00,0.00,100.00,100.00
+low,high,fifo,100.00,1.95,8.42,0.00,19.15,79.59,80.53
+low,high,priority,100.00,1.97,8.42,0.00,19.15,79.59,80.53
+high,low,fifo,84.06,79.38,84.43,0.00,0.00,100.00,100.00
+high,low,priority,84.06,84.06,84.43,0.00,0.00,100.00,100.00
+high,high,fifo,84.06,0.61,2.87,0.00,35.63,63.60,64.13
+high,high,priority,84.06,0.99,2.83,0.00,35.68,63.60,64.13

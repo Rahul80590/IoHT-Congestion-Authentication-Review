@@ -1,0 +1,18 @@
+{
+  "pubmed_raw": 243,
+  "pubmed_unique": 229,
+  "pubmed_raw_records_with_abstract": 228,
+  "ieee_raw": 3633,
+  "ieee_type_removed": 13,
+  "ieee_retained": 3620,
+  "ieee_unique": 2609,
+  "exact_doi_matches": 15,
+  "combined_unique": 2823,
+  "combined_raw": 3876,
+  "acm_archived_new_rows": 363,
+  "wos_archived_new_rows": 746,
+  "expanded_subtotal": 3932,
+  "one_additional_journal_record": "10.1016/j.adhoc.2018.04.006",
+  "expanded_verified_rows": 3933,
+  "legacy_abstracts_available": 2820
+}
